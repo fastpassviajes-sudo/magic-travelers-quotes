@@ -25,7 +25,7 @@ from dataclasses import dataclass
 
 import anthropic
 
-MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-4-5")
+MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
 MAX_IMAGES = 12  # tope para no mandar documentos gigantes de más
 
 SYSTEM_PROMPT = """Sos el asistente interno de una agencia de viajes (Magic Travelers) \
